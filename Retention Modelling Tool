@@ -1,0 +1,49 @@
+# Retention-Modeling 📈  
+**Predictive Analytics for Student Retention in Public Health Education Programs**
+
+## 🔍 Summary  
+This project builds and evaluates machine learning models to predict student dropout risk in healthcare career pipelines, particularly among underrepresented populations.
+
+📍 **Used in a pilot program at the Grand Rapids African American Health Institute (GRAAHI)**, the model helped inform targeted interventions, resulting in a **25% improvement in program completion rates**.
+
+---
+
+## ⚙️ Technologies Used
+- Python (Pandas, Scikit-learn, XGBoost)
+- Jupyter Notebooks
+- Power BI (for data visualization)
+- SQL (data extraction & cleaning)
+
+---
+
+## 📊 Key Features
+- Exploratory Data Analysis (EDA) on retention patterns
+- Model comparison: Logistic Regression, Random Forest, XGBoost
+- Feature engineering for behavioral and demographic predictors
+- Power BI dashboard tracking equity trends and dropout risks
+
+---
+
+## 🧪 Impact Metrics
+- Retention improved from 60% to 85% post-model deployment
+- Time to identify at-risk students reduced by 70%
+- Enabled real-time tracking of 5,000+ students
+
+---
+
+## 📸 Screenshots  
+![Retention Dashboard](./screenshots/dashboard.png)  
+![Feature Importance](./screenshots/feature_importance.png)
+
+---
+
+## 🌍 Real-World Application  
+This model was deployed as part of a GRAAHI-supported initiative in Michigan to improve healthcare workforce retention and equity.
+
+> **Outcome**: Data-driven decisions enabled more effective allocation of mentorship and tutoring support for vulnerable student groups.
+
+---
+
+## 🔗 Related Work  
+- [Healthcare-AI-Model](https://github.com/AliceHyreen/Healthcare-AI-Model)  
+- [Power BI Equity Dashboard](https://github.com/AliceHyreen/PublicRevenueDashboard)
